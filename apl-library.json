@@ -1,0 +1,20 @@
+{
+  "name": "portier_cli",
+  "package": "portier-cli",
+  "version": "1.0.0",
+  "title": "مكتبة portier_cli — مكتبة portier للغة APL للغة APL",
+  "description": "مكتبة portier للغة APL. كلمات عربية للغة APL تلف حزمة portier.",
+  "entry": "portier_cli_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "portier-cli"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "portier_cli"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-portier_cli"
+}
